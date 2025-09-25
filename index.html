@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEFOR Arcángeles Puebla</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--azul:#0b4f8a;--azul-claro:#2e73b8;--blanco:#ffffff;--gris:#f2f6fb;}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; margin:0; background:var(--gris); color:#0b2b3a; line-height:1.5}
+.header-hero{position:relative;height:70vh;background:url('imagenes/portada.png') center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:var(--blanco)}
+.header-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg, rgba(11,79,138,0.6), rgba(11,79,138,0.3));}
+.header-hero .inner{position:relative;z-index:2;text-align:center;padding:20px}
+.header-hero img.logo{height:90px;margin-bottom:12px}
+.header-hero h1{margin:0;font-size:2.4rem;letter-spacing:1px}
+.header-hero p{margin:8px 0 0;font-size:1.1rem}
+
+nav.index{background:var(--blanco); padding:10px 16px; border-bottom:1px solid #e6eef9; position:sticky;top:0;z-index:20}
+nav.index ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0;justify-content:center}
+nav.index a{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;color:var(--azul);text-decoration:none;font-weight:600}
+nav.index a:hover{background:#eef6ff}
+
+main{max-width:1100px;margin:20px auto;padding:12px}
+section.card{background:var(--blanco);border-radius:12px;padding:22px;margin:18px 0;box-shadow:0 6px 18px rgba(11,79,138,0.06);opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease}
+section.card.visible{opacity:1;transform:none}
+h2{color:var(--azul);margin-top:0;border-bottom:3px solid var(--azul-claro);padding-bottom:6px}
+.logo-meaning{display:flex;gap:18px;flex-wrap:wrap}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:12px}
+.card-person{background:#fff;border-radius:12px;padding:16px;text-align:center;box-shadow:0 4px 12px rgba(11,79,138,0.04)}
+.card-person img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--azul);margin-bottom:10px}
+ul{margin:0 0 0 1.2rem}
+footer{background:var(--azul);color:var(--blanco);text-align:center;padding:20px;margin-top:18px}
+footer .socials{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:8px}
+footer .socials a{background:var(--blanco);color:var(--azul);padding:8px 10px;border-radius:8px;text-decoration:none;font-weight:700}
+
+html{scroll-behavior:smooth}
+@media (max-width:700px){.header-hero{height:50vh}.header-hero h1{font-size:1.6rem}.card-person img{width:96px;height:96px}}
+</style>
+</head>
+<body>
+
+<header class="header-hero" id="inicio">
+  <div class="inner">
+    <img src="imagenes/logo_arcangeles.png" alt="Logo" class="logo" onclick="window.location='#inicio'">
+    <h1>CEFOR ARCÁNGELES PUEBLA</h1>
+    <p>Con alas hacia la victoria</p>
+    <p style="margin-top:12px"><a href="#indice" style="background:var(--azul-claro); color:white; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:700">Conócenos</a></p>
+  </div>
+</header>
+
+<nav class="index" id="indice" aria-label="Índice">
+  <ul>
+    <li><a href="#logo">🛡️ Logo</a></li>
+    <li><a href="#identidad">🏫 Identidad</a></li>
+    <li><a href="#objetivos">🎯 Objetivos</a></li>
+    <li><a href="#metas">🚀 Metas</a></li>
+    <li><a href="#organigrama">👥 Organigrama</a></li>
+    <li><a href="#categorias">🧒 Categorías</a></li>
+    <li><a href="#metodologia">⚽ Metodología</a></li>
+    <li><a href="#proyeccion">🌎 Proyección</a></li>
+    <li><a href="#infraestructura">🏟️ Infraestructura</a></li>
+    <li><a href="#contacto">📧 Contacto</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section id="logo" class="card card-logo">
+    <h2>Significado del Logotipo</h2>
+    <div class="logo-meaning">
+      <div><h3>El Arcángel</h3><p>Protección, guía y fortaleza; cualidades que transmiten seguridad y liderazgo dentro y fuera de la cancha. Las alas evocan libertad y elevación.</p></div>
+      <div><h3>El Balón</h3><p>El balón representa la pasión por el fútbol y el eje central del entrenamiento. Unido al arcángel simboliza liderazgo deportivo.</p></div>
+    </div>
+    <h3>Colores</h3>
+    <p><strong>Azul oscuro:</strong> confianza. <strong>Dorado:</strong> victoria. <strong>Blanco:</strong> pureza.</p>
+  </section>
+
+  <section id="identidad" class="card">
+    <h2>Identidad del Centro</h2>
+    <p><strong>Nombre:</strong> CEFOR Arcángeles Puebla</p>
+    <p><strong>Misión:</strong> Formar integralmente a niños y jóvenes mediante el fútbol, fomentando valores y habilidades.</p>
+    <p><strong>Visión:</strong> Ser un referente en formación deportiva en Puebla.</p>
+    <p><strong>Valores:</strong> Respeto, compromiso, disciplina, solidaridad y pasión.</p>
+  </section>
+
+  <section id="objetivos" class="card">
+    <h2>Objetivos</h2>
+    <ul>
+      <li><strong>General:</strong> Formar futbolistas integralmente.</li>
+      <li><strong>Deportivos:</strong> Desarrollar técnica, táctica y condición física.</li>
+      <li><strong>Formativos:</strong> Fomentar disciplina y hábitos saludables.</li>
+      <li><strong>Institucionales:</strong> Posicionar al centro y crear convenios.</li>
+    </ul>
+  </section>
+
+  <section id="metas" class="card">
+    <h2>Metas</h2>
+    <p><strong>Corto plazo:</strong> Reclutar 100 jugadores y 3 categorías.</p>
+    <p><strong>Mediano plazo:</strong> Consolidar 5 categorías y participación en visorias.</p>
+  </section>
+
+  <section id="organigrama" class="card">
+    <h2>Organigrama</h2>
+    <p><img src="imagenes/organigrama.jpeg" alt="Organigrama" style="max-width:100%; border-radius:10px; border:2px solid var(--azul)"></p>
+  </section>
+
+  <section id="team" class="card">
+    <h2>Equipo</h2>
+    <div class="team-grid">
+      <div class="card-person"><img src="imagenes/haziel.jpeg" alt="Haziel"><h3>Leonardo Haziel Ramírez Hernández</h3><p>Director General. Experiencia deportiva y administrativa.</p></div>
+      <div class="card-person"><img src="imagenes/luis.jpeg" alt="Luis"><h3>Luis Ángel Guerrero González</h3><p>Coordinador Deportivo. Planeación y supervisión de entrenadores.</p></div>
+      <div class="card-person"><img src="imagenes/lizbeth.jpeg" alt="Lizbeth"><h3>Lizbeth Hernández Romero</h3><p>Entrenadora. Trabajo en categorías formativas y motivación.</p></div>
+      <div class="card-person"><img src="imagenes/gabriel.jpeg" alt="Gabriel"><h3>Gabriel Contreras Solís</h3><p>Entrenador. Trayectoria en formación juvenil.</p></div>
+      <div class="card-person"><img src="imagenes/luiseduardo.jpeg" alt="Luis Eduardo"><h3>Luis Eduardo Benítez Ramírez</h3><p>Entrenador con experiencia en fútbol femenil.</p></div>
+      <div class="card-person"><img src="imagenes/emilio.jpeg" alt="Emilio"><h3>Emilio Alvarado Gutiérrez</h3><p>Lic. en Administración y Entrenador. Organización y trabajo en equipo.</p></div>
+      <div class="card-person"><img src="imagenes/leonardo.jpeg" alt="Leonardo"><h3>Leonardo Alvarado Gutiérrez</h3><p>Lic. en Administración y Gestión Deportiva.</p></div>
+      <div class="card-person"><img src="imagenes/josealberto.jpeg" alt="Jose Alberto"><h3>José Alberto García Cabrera</h3><p>Lic. en Administración y Gestión Deportiva.</p></div>
+      <div class="card-person"><img src="imagenes/gerson.jpeg" alt="Gerson"><h3>Gerson Martínez Hernández</h3><p>Lic. en Administración y Gestión Deportiva. Logística y coordinación de ligas.</p></div>
+      <div class="card-person"><img src="imagenes/luciana.jpeg" alt="Luciana"><h3>Luciana Guevara Olmos</h3><p>Fisioterapeuta. Prevención y rehabilitación de lesiones.</p></div>
+      <div class="card-person"><img src="imagenes/edith.jpeg" alt="Edith"><h3>Edith Pérez Olguín</h3><p>Enfermera y Nutricionista. Planes de alimentación y salud.</p></div>
+      <div class="card-person"><img src="imagenes/azael.jpeg" alt="Azael"><h3>Baldomero Azael Tepetitla Reyes</h3><p>Especialista en Marketing. Gestión de redes y contenido.</p></div>
+      <div class="card-person"><img src="imagenes/joab.jpeg" alt="Joab"><h3>Joab Said Ibáñez Mozo</h3><p>Especialista en Marketing. Estrategias digitales.</p></div>
+    </div>
+  </section>
+
+  <section id="categorias" class="card">
+    <h2>Categorías de Formación</h2>
+    <ul>
+      <li>Infantil: 6–9 años</li>
+      <li>Juvenil Menor: 10–12 años</li>
+      <li>Juvenil Intermedia: 13–15 años</li>
+      <li>Juvenil Mayor: 16–18 años</li>
+      <li>Libre/Avanzado: 18–22 años</li>
+    </ul>
+  </section>
+
+  <section id="metodologia" class="card">
+    <h2>Metodología de Entrenamiento</h2>
+    <ul>
+      <li><strong>Técnica:</strong> control, pase, tiro.</li>
+      <li><strong>Táctica:</strong> posicionamiento y estrategia.</li>
+      <li><strong>Física:</strong> resistencia, fuerza y velocidad.</li>
+      <li><strong>Psicológica:</strong> motivación y liderazgo.</li>
+    </ul>
+  </section>
+
+  <section id="proyeccion" class="card">
+    <h2>Proyección y Vinculación</h2>
+    <ul>
+      <li>Participación en torneos locales y nacionales.</li>
+      <li>Convenios con clubes profesionales.</li>
+      <li>Organización de visorías abiertas.</li>
+    </ul>
+  </section>
+
+  <section id="infraestructura" class="card">
+    <h2>Infraestructura</h2>
+    <ul>
+      <li>Canchas de fútbol (profesional y sintética)</li>
+      <li>Vestidores</li>
+      <li>Área administrativa</li>
+      <li>Gimnasio</li>
+      <li>Área médica</li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="card">
+    <h2>Contacto</h2>
+    <p>📧 <a href="mailto:cefor.arcangelespue@gmail.com">cefor.arcangelespue@gmail.com</a></p>
+    <div class="team-grid" style="justify-content:center; align-items:center;">
+      <a href="https://www.tiktok.com/@ceforarcangelespue?_t=ZS-900rPXsqfjU&_r=1" target="_blank" style="text-decoration:none;color:var(--azul)"><i class="fab fa-tiktok" style="font-size:28px"></i><span style="margin-left:8px">TikTok</span></a>
+      <a href="https://www.instagram.com/ceforarcangelespuebla?igsh=MXc2ODN5Nmt2ZjJoaw==" target="_blank" style="text-decoration:none;color:var(--azul)"><i class="fab fa-instagram" style="font-size:28px"></i><span style="margin-left:8px">Instagram</span></a>
+      <a href="https://www.facebook.com/share/17SetxLV6B/" target="_blank" style="text-decoration:none;color:var(--azul)"><i class="fab fa-facebook" style="font-size:28px"></i><span style="margin-left:8px">Facebook</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div>© 2025 CEFOR Arcángeles Puebla. Todos los derechos reservados.</div>
+  <div class="socials">
+    <a href="mailto:cefor.arcangelespue@gmail.com" title="Correo"><i class="fas fa-envelope"></i></a>
+    <a href="https://www.tiktok.com/@ceforarcangelespue?_t=ZS-900rPXsqfjU&_r=1" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+    <a href="https://www.instagram.com/ceforarcangelespuebla?igsh=MXc2ODN5Nmt2ZjJoaw==" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.facebook.com/share/17SetxLV6B/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+  </div>
+</footer>
+
+<script>
+// Fade-in on scroll
+const observer = new IntersectionObserver((entries)=> {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, {threshold: 0.15});
+document.querySelectorAll('section.card').forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
